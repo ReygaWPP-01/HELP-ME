@@ -1,0 +1,1 @@
+Dinyatakan 1 <=10 true karena 1 bernilai sama dengan atau kurang dari 10.
